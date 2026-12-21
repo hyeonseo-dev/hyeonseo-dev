@@ -1,5 +1,5 @@
 ## Android Developer
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=dev-hyeonseo)](https://github.com/dev-hyeonseo/github-readme-stats)
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=hyeonseo-dev)](https://github.com/hyeonseo-dev/github-readme-stats)
 
 ### Interest
 - Kotlin
